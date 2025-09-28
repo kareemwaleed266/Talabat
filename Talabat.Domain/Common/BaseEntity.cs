@@ -6,8 +6,9 @@ using System.Threading.Tasks;
 
 namespace Talabat.Domain.Common
 {
-    internal class BaseEntity <TKey> where TKey : IEquatable<TKey>
+    public class BaseEntity <TKey> where TKey : IEquatable<TKey>
     {
-        public TKey Id { get; set;
+        public TKey Id { get; set;}
     }
 }
+
