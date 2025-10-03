@@ -1,4 +1,4 @@
-namespace Talabat.APIs
+namespace Talabat.APIs.Controllers
 {
     public class WeatherForecast
     {
